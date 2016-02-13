@@ -2,4 +2,4 @@ Gateshark is the Nintendo 3DS AR Support by Gateway. This modification of the NT
 
 Game | Issue
 -----|-----
-Test|a
+Pokémon ORAS|Game and Debugger crash. Unknown reason.
