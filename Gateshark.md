@@ -1,6 +1,6 @@
 Gateshark is the new AR format for used by Gateway for Nintendo 3ds Cheatcodes
 
-
+## Codes
 Command | Block A | Block B | Explanation
 ---|---|---|---
 0x0 | 0XXXXXXX | YYYYYYYY | Write WORD YYYYYYYY to 0XXXXXXX + Offset
@@ -31,6 +31,7 @@ Command | Block A | Block B | Explanation
 0xDC | DC000000 | YYYYYYYY | Adds YYYYYYYY to the Offset
 0xDD | DD000000 | YYYYYYYY | GATEWAY ONLY: Activates with the button code YYYYYYYY
 
+## Button Codes
 Button | Value
 ---|---
 A | 0x00000001
