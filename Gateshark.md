@@ -1,4 +1,4 @@
-Gateshark is the new AR format for used by Gateway for Nintendo 3ds Cheatcodes
+Gateshark is the new AR format used by Gateway for Nintendo 3ds Cheatcodes
 
 ## Codes
 Command | Block A | Block B | Explanation
@@ -6,12 +6,12 @@ Command | Block A | Block B | Explanation
 0x0 | 0XXXXXXX | YYYYYYYY | Write WORD YYYYYYYY to 0XXXXXXX + Offset
 0x1 | 1XXXXXXX | 0000YYYY | Write SHORT YYYY to 0XXXXXXX + Offset
 0x2 | 2XXXXXXX | 000000YY | Write BYTE YY to 0XXXXXXX + Offset
-0x3 | 3XXXXXXX | YYYYYYYY | WORD Value at 0XXXXXXX + Offset is less then YYYYYYYY
-0x4 | 4XXXXXXX | YYYYYYYY | WORD Value at 0XXXXXXX + Offset is more then YYYYYYYY
+0x3 | 3XXXXXXX | YYYYYYYY | WORD Value at 0XXXXXXX + Offset is less than YYYYYYYY
+0x4 | 4XXXXXXX | YYYYYYYY | WORD Value at 0XXXXXXX + Offset is more than YYYYYYYY
 0x5 | 5XXXXXXX | YYYYYYYY | WORD Value at 0XXXXXXX + Offset is equal to YYYYYYYY
 0x6 | 6XXXXXXX | YYYYYYYY | WORD Value at 0XXXXXXX + Offset is not equal to YYYYYYYY
-0x7 | 7XXXXXXX | 0000YYYY | SHORT Value at 0XXXXXXX + Offset is less then YYYY
-0x8 | 8XXXXXXX | 0000YYYY | SHORT Value at 0XXXXXXX + Offset is more then YYYY
+0x7 | 7XXXXXXX | 0000YYYY | SHORT Value at 0XXXXXXX + Offset is less than YYYY
+0x8 | 8XXXXXXX | 0000YYYY | SHORT Value at 0XXXXXXX + Offset is more than YYYY
 0x9 | 9XXXXXXX | 0000YYYY | SHORT Value at 0XXXXXXX + Offset is equal to YYYY
 0xA | AXXXXXXX | 0000YYYY | SHORT Value at 0XXXXXXX + Offset is not equal to YYYY
 0xB | BXXXXXXX | 00000000 | Set Offset to the WORD value at 0XXXXXXX + Offset
