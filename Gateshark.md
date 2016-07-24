@@ -22,12 +22,12 @@ Command | Block A | Block B | Explanation
 0xD3 | D3000000 | YYYYYYYY | Sets the offset to YYYYYYYY
 0xD4 | D4000000 | YYYYYYYY | Adds YYYYYYYY to the DxData (?)
 0xD5 | D5000000 | YYYYYYYY | Sets the DxData to YYYYYYYY
-0xD6 | D6000000 | YYYYYYYY | Writes WORD value of YYYYYYYY to the DxData and increase offset by 4
-0xD7 | D7000000 | YYYYYYYY | Writes SHORT value of YYYYYYYY to the DxData and increase offset by 2
-0xD8 | D8000000 | YYYYYYYY | Writes BYTE value of YYYYYYYY to the DxData and increase offset by 1
-0xD9 | D9000000 | YYYYYYYY | Loads WORD value from the DxData to YYYYYYYY
-0xDA | DA000000 | YYYYYYYY | Loads SHORT value from the DxData to YYYYYYYY
-0xDB | DB000000 | YYYYYYYY | Loads BYTE value from the DxData to YYYYYYYY
+0xD6 | D9000000 | YYYYYYYY | Loads WORD value from the DxData to YYYYYYYY
+0xD7 | DA000000 | YYYYYYYY | Loads SHORT value from the DxData to YYYYYYYY
+0xD8 | DB000000 | YYYYYYYY | Loads BYTE value from the DxData to YYYYYYYY
+0xD9 | D6000000 | YYYYYYYY | Writes WORD value of YYYYYYYY to the DxData and increase offset by 4
+0xDA | D7000000 | YYYYYYYY | Writes SHORT value of YYYYYYYY to the DxData and increase offset by 2
+0xDB | D8000000 | YYYYYYYY | Writes BYTE value of YYYYYYYY to the DxData and increase offset by 1
 0xDC | DC000000 | YYYYYYYY | Adds YYYYYYYY to the Offset
 0xDD | DD000000 | YYYYYYYY | GATEWAY ONLY: Activates with the button code YYYYYYYY
 
